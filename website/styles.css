@@ -154,9 +154,23 @@ a{color:var(--teal-ink)}
 .adme-tbl td.good{color:#3fd0c6;font-weight:600}
 
 /* corvix */
-.corvix{background:linear-gradient(135deg,var(--alt),var(--bg))}
+.corvix{background:var(--bg)}
+.stats.light div{background:var(--alt)}
+.stats.light b{color:var(--teal-ink)}
+.stats.light span{color:var(--mute)}
+.services{margin-bottom:40px}
+.services li::before{background:var(--teal)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-bottom:48px}
+.principles div{padding:24px;border-radius:18px;background:var(--navy);color:#e8eef4}
+.principles p{color:#a7b5c4;margin:0}
+.corvix-lower{margin-bottom:24px}
+.sources{font-size:14px;color:var(--mute)}
 .corvix-points{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.corvix-points li{padding:18px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal)}
+.corvix-points li{padding:16px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);color:var(--mute)}
+.corvix-points b{display:block;color:var(--ink)}
+address{font-style:normal;margin:24px 0 16px;color:#c9d5e1;line-height:1.7}
+address a{color:#3fd0c6}
+.contact .note{color:#a7b5c4}
 
 /* contact */
 .contact{background:var(--navy);color:#e8eef4}

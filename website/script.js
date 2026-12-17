@@ -72,6 +72,30 @@
   });
   showRoute('screen');
 
+  // CorvixIQ (content from corvixiq.com)
+  const services = [
+    ['Decode', 'FASTQ files: process and analyze sequencing reads in a structured workflow'],
+    ['Focus', 'One variant: investigate an alteration with its clinical context, classification and sources'],
+    ['Spectrum', 'A VCF file: move from variant files to a set of findings you can investigate'],
+    ['Expert', 'A genomic question: get evidence-grounded answers in conversation'],
+    ['Reports', 'A clinical report: bring selected findings into a document your team can refine']
+  ];
+  $('services').innerHTML = services.map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join('');
+  const principles = [
+    ['Deterministic', 'Classification follows fixed, versioned rules. The same variant and evidence lead to the same outcome, every time.'],
+    ['Traceable', 'Each criterion keeps its decision path, data source and confidence notes, so every call can be followed back to its origin.'],
+    ['Reviewable', 'Specialists see what was triggered, what needs manual review and what data was unavailable, and stay in control of what is reported.']
+  ];
+  $('principles').innerHTML = principles.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+  const trust = [
+    ['HIPAA compliant', 'Encrypted storage and authenticated, time-limited sessions.'],
+    ['Role-based access', 'Each team sees only the data its work requires.'],
+    ['Audit trail', 'Reviews, changes and report decisions trace back to who made them and when.'],
+    ['Cloud or local', 'Use the cloud workspace, or keep data on infrastructure you control.']
+  ];
+  $('trust').innerHTML = trust.map(([t, d]) => `<li><b>${t}</b>${d}</li>`).join('');
+  $('sources').textContent = 'Evidence from ClinVar, ClinGen, gnomAD, dbNSFP, MANE, SpliceAI, REVEL, UniProt, Europe PMC and proprietary databases.';
+
   // Ranking parameters
   const params = ['Blocking site', 'Interface geometry', 'Cross-model agreement', 'Selectivity risks', 'Solubility / stability', 'Chemistry / synthesis'];
   $('params').innerHTML = params.map((p, i) => `<li><i>${i + 1}</i>${p}</li>`).join('');
@@ -103,8 +127,17 @@
       status.textContent = 'Please fill in your name, a valid email and a message.';
       return;
     }
+    // No backend: prepare an email in the visitor's mail app, like corvixiq.com does
+    const v = id => $(id).value.trim();
+    const to = v('cInterest').startsWith('CorvixIQ') ? 'sales@corvixiq.com' : 'support@precura.ai';
+    const body = `Name: ${v('cName')}\nEmail: ${v('cEmail')}\nOrganisation: ${v('cOrg')}\nInterested in: ${v('cInterest')}\n\n${v('cMsg')}`;
+    const href = `mailto:${to}?subject=${encodeURIComponent('Enquiry: ' + v('cInterest'))}&body=${encodeURIComponent(body)}`;
     status.className = 'form-status ok';
-    status.textContent = 'Thanks! Your enquiry is ready. (This form isn\u2019t connected to an inbox yet, so nothing was sent.)';
+    status.innerHTML = '';
+    status.append(`Your email to ${to} is ready. If your mail app didn't open, `);
+    const a = document.createElement('a'); a.href = href; a.textContent = 'open it here';
+    status.append(a, '.');
+    location.href = href;
   });
 
   $('year').textContent = new Date().getFullYear();
