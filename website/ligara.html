@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ligara · PreCura AI</title>
+<meta name="claude:search" content="Ligara product page on the PreCura AI site: AI-driven discovery of peptides and small molecules that inhibit or activate a receptor. Visitors switch between virtual screening and de novo design pipelines, compare them, and read a calcium-channel case study with ADME data. Navy and teal page with a receptor–peptide illustration and funnel charts.">
+<meta name="description" content="Ligara by PreCura AI: AI-driven virtual screening and de novo design of peptides and small molecules.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand" aria-label="PreCura AI home">
+      <img class="logo logo-dark" src="assets/precura-logo.png" alt="PreCura AI" width="154" height="35">
+      <img class="logo logo-light" src="assets/precura-logo-light.png" alt="" width="154" height="35">
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav id="navLinks" class="links">
+      <a href="corvixiq.html">CorvixIQ</a>
+      <a href="ligara.html" aria-current="page">Ligara</a>
+      <a href="index.html#expertise">Expertise</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact" class="btn btn-sm">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker">Ligara™ · AI drug discovery</p>
+      <h1>AI-driven discovery of receptor inhibitors and activators</h1>
+      <p class="lead">From idea to experimentally validated inhibition or activation: Ligara finds peptides and small molecules for your receptor by screening about a billion molecules in weeks, or by designing new ones.</p>
+      <div class="cta">
+        <a href="#ligara" class="btn">See how it works</a>
+        <a href="#case-study" class="btn btn-ghost">Read the case study</a>
+      </div>
+    </div>
+    <figure class="hero-art" aria-label="Illustration of a peptide bound to a receptor">
+      <svg viewBox="0 0 420 460" role="img">
+        <defs>
+          <linearGradient id="helix" x1="0" x2="1"><stop offset="0" stop-color="#9fb4cc"/><stop offset=".5" stop-color="#e6eef7"/><stop offset="1" stop-color="#7f96b2"/></linearGradient>
+        </defs>
+        <g class="helices" fill="none" stroke="url(#helix)" stroke-width="14" stroke-linecap="round">
+          <path d="M90 120 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36"/>
+          <path d="M170 110 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36"/>
+          <path d="M250 120 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36"/>
+          <path d="M330 130 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36 q40 18 0 36 q-40 18 0 36"/>
+        </g>
+        <g fill="none" stroke="#8aa1bd" stroke-width="6" stroke-linecap="round">
+          <path d="M90 120 C 100 60, 160 60, 170 110"/>
+          <path d="M250 120 C 260 70, 320 80, 330 130"/>
+          <path d="M90 372 C 110 430, 230 430, 250 372"/>
+          <path d="M170 398 C 200 440, 320 420, 330 346"/>
+        </g>
+        <g class="peptide" fill="#10a29a">
+          <circle cx="150" cy="78" r="11"/><circle cx="168" cy="70" r="11"/><circle cx="187" cy="66" r="11"/><circle cx="206" cy="68" r="11"/><circle cx="225" cy="64" r="11"/><circle cx="243" cy="70" r="11"/><circle cx="252" cy="86" r="11"/><circle cx="238" cy="98" r="11"/><circle cx="218" cy="96" r="11"/><circle cx="198" cy="98" r="11"/><circle cx="178" cy="96" r="11"/><circle cx="160" cy="92" r="11"/>
+        </g>
+        <g class="tags" font-family="Inter, sans-serif" font-size="13" font-weight="600">
+          <rect x="268" y="28" width="82" height="28" rx="8" class="tag"/><text x="309" y="47" text-anchor="middle">Peptide</text>
+          <rect x="16" y="230" width="84" height="28" rx="8" class="tag"/><text x="58" y="249" text-anchor="middle">Receptor</text>
+        </g>
+      </svg>
+      <figcaption>Receptor–peptide complex</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- LIGARA -->
+<section id="ligara" class="band">
+  <div class="wrap">
+    <p class="kicker">Ligara™ drug discovery</p>
+    <h2>Two routes from a target to validated hits</h2>
+    <p class="lead narrow">Ligara offers two routes to drug candidates: search the molecules that already exist, or generate ones that don't. Each round of assay results retrains the models, so synthesis budget goes only to likely binders.</p>
+
+    <div class="tabs" role="tablist" aria-label="Discovery route">
+      <button role="tab" id="tab-screen" aria-selected="true" aria-controls="route">Virtual screening</button>
+      <button role="tab" id="tab-denovo" aria-selected="false" aria-controls="route">De novo design</button>
+    </div>
+
+    <div id="route" role="tabpanel" aria-live="polite">
+      <p class="route-sub" id="routeSub"></p>
+      <ol class="steps" id="steps"></ol>
+      <p class="loop" id="loop"></p>
+      <div class="funnel-wrap">
+        <div class="funnel" id="funnel"></div>
+        <div class="why">
+          <h3 id="whyTitle"></h3>
+          <ul id="whyList"></ul>
+        </div>
+      </div>
+      <p class="note" id="funnelNote"></p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="plain">
+  <div class="wrap">
+    <h2>Which route fits your programme</h2>
+    <div class="scroll">
+      <table class="compare">
+        <thead><tr><th></th><th class="c-screen">Virtual screening</th><th class="c-denovo">De novo design</th></tr></thead>
+        <tbody>
+          <tr><th>Chemical space</th><td>Existing or enumerated libraries</td><td>Generated on demand, effectively unbounded</td></tr>
+          <tr><th>Novelty</th><td>Known or purchasable compounds</td><td>New structures with fresh patent potential</td></tr>
+          <tr><th>Time to first test</th><td>Fast: buy and assay</td><td>Slower: synthesis needed first</td></tr>
+          <tr><th>Feedback loop</th><td>Assay data retrain the scoring model</td><td>Assay data retrain the generator</td></tr>
+          <tr><th>Best when</th><td>Good starting chemotypes exist</td><td>Few hits exist and new IP is needed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- MECHANISMS -->
+<section class="plain alt">
+  <div class="wrap grid2 mech">
+    <div>
+      <h2>The useful interface isn't always the easiest to bind</h2>
+      <p>Ligara starts from pretrained models, so work can begin without receptor-specific labels. It screens known peptides and small molecules or generates new designs, then separates true antagonists from binders that don't inhibit.</p>
+      <div class="modal-kinds">
+        <div><b>Linear peptide</b><span>Conformational flexibility</span></div>
+        <div><b>Cyclic peptide</b><span>Constrained topology</span></div>
+        <div><b>Folded miniprotein</b><span>Compact protein fold</span></div>
+      </div>
+    </div>
+    <ol class="mechs">
+      <li><h3>Occupy the ligand site</h3><p>Prevent the essential receptor–ligand interaction.</p></li>
+      <li><h3>Disrupt an essential interface</h3><p>Target a required partner or assembly interface.</p></li>
+      <li><h3>Favour an inactive state</h3><p>Pursue with a conformational hypothesis.</p></li>
+    </ol>
+  </div>
+  <div class="wrap outcomes">
+    <div><h3>Non-blocking binder</h3><p>Binds without the intended inhibition.</p></div>
+    <div><h3>Agonist</h3><p>Receptor activity is stimulated.</p></div>
+    <div class="hit"><h3>Potential antagonist</h3><p>Ligand-driven activity may be blocked.</p></div>
+  </div>
+</section>
+
+<!-- RANKING -->
+<section class="plain">
+  <div class="wrap grid2">
+    <div>
+      <h2>Every candidate is ranked on six parameters</h2>
+      <ul class="params" id="params"></ul>
+    </div>
+    <div class="adme">
+      <h3>ADME prediction</h3>
+      <p>Absorption, distribution, metabolism and excretion are scored for each candidate:</p>
+      <dl>
+        <dt>Drug-likeness</dt><dd>Lipinski's Rule of Five. Fewer violations is better.</dd>
+        <dt>Human oral absorption (%HOA)</dt><dd>Higher means better absorption.</dd>
+        <dt>Lipophilicity (QPlogPo/w)</dt><dd>Should sit within 0 to 5.</dd>
+        <dt>Cardiotoxicity (QPlogHERG)</dt><dd>Lower values mean lower risk.</dd>
+      </dl>
+      <p class="note">Ligara also runs DFT (HOMO–LUMO gap) stability analysis and predicts toxicity: LD50, blood–brain barrier, hepatotoxicity, carcinogenicity, immunotoxicity and cytotoxicity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section id="case-study" class="band dark">
+  <div class="wrap">
+    <p class="kicker">Case study</p>
+    <h2>Six blockers for a calcium channel in two months</h2>
+    <p class="lead narrow">A client asked us to find new molecules that block a specific Ca²⁺ channel.</p>
+    <div class="stats">
+      <div><b>100M</b><span>molecules screened</span></div>
+      <div><b>6</b><span>ideal target molecules identified</span></div>
+      <div><b>2 months</b><span>total time</span></div>
+    </div>
+    <h3 class="tbl-title">Best ADME compounds</h3>
+    <div class="scroll">
+      <table class="adme-tbl">
+        <thead><tr><th>Compound</th><th>Mol. wt</th><th>HB donor</th><th>HB acceptor</th><th>%HOA</th><th>QPlogPo/w</th><th>QPlogHERG</th><th>Ro5 violations</th></tr></thead>
+        <tbody id="admeRows"></tbody>
+      </table>
+    </div>
+    <p class="note">All six compounds have zero Rule-of-Five violations and lipophilicity within the 0–5 range.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="band contact">
+  <div class="wrap grid2">
+    <h2>Start a Ligara project</h2>
+    <div><p class="lead">Tell us about your target and we'll suggest whether virtual screening or de novo design fits best.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">Contact us</a></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img class="logo logo-light" src="assets/precura-logo-light.png" alt="PreCura AI" width="140" height="32">
+    <nav><a href="corvixiq.html">CorvixIQ</a><a href="ligara.html">Ligara</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+    <p>© <span id="year"></span> PreCuraAI, LLC · 1350 Broadway, 11th Floor, New York, NY 10018 · Ligara is a trademark of PreCuraAI, LLC.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

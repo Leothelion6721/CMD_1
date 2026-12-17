@@ -12,6 +12,7 @@
   });
 
   // Ligara routes (content from the Ligara deck)
+  if ($('steps')) {
   const routes = {
     screen: {
       sub: 'Screening of compound libraries: from virtual molecules to a short list of validated hits.',
@@ -71,8 +72,10 @@
     }
   });
   showRoute('screen');
+  }
 
   // CorvixIQ (content from corvixiq.com)
+  if ($('services')) {
   const services = [
     ['Decode', 'FASTQ files: process and analyze sequencing reads in a structured workflow'],
     ['Focus', 'One variant: investigate an alteration with its clinical context, classification and sources'],
@@ -95,12 +98,16 @@
   ];
   $('trust').innerHTML = trust.map(([t, d]) => `<li><b>${t}</b>${d}</li>`).join('');
   $('sources').textContent = 'Evidence from ClinVar, ClinGen, gnomAD, dbNSFP, MANE, SpliceAI, REVEL, UniProt, Europe PMC and proprietary databases.';
+  }
 
   // Ranking parameters
+  if ($('params')) {
   const params = ['Blocking site', 'Interface geometry', 'Cross-model agreement', 'Selectivity risks', 'Solubility / stability', 'Chemistry / synthesis'];
   $('params').innerHTML = params.map((p, i) => `<li><i>${i + 1}</i>${p}</li>`).join('');
+  }
 
   // Case-study ADME table (from the Ligara deck)
+  if ($('admeRows')) {
   const adme = [
     ['ZINC90734156', 314.315, 1, 5, 95.46, 2.883, -5.428, 0],
     ['ZINC18266050', 326.394, 2, 6, 85.38, 2.407, -4.673, 0],
@@ -111,8 +118,10 @@
   ];
   const fmt = (v, i) => i === 4 ? v.toFixed(2) : String(v).replace('-', '−');
   $('admeRows').innerHTML = adme.map(r => `<tr>${r.map((v, i) => `<td${i === 7 ? ' class="good"' : ''}>${typeof v === 'number' ? fmt(v, i) : v}</td>`).join('')}</tr>`).join('');
+  }
 
   // Contact form (no backend yet)
+  if ($('contactForm')) {
   const form = $('contactForm'), status = $('formStatus');
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -139,6 +148,7 @@
     status.append(a, '.');
     location.href = href;
   });
+  }
 
   $('year').textContent = new Date().getFullYear();
 }
