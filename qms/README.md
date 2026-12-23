@@ -1,9 +1,9 @@
 # CorvixIQ Quality Management System (QMS)
 
-**Organization:** PreCuraAI, LLC — 1350 Broadway, 11th Floor, New York, NY 10018
-**Product:** CorvixIQ clinical genomics platform (Decode, Focus, Spectrum, Expert, Reports)
-**Standard:** ISO 13485:2016, as incorporated by reference into FDA's Quality Management System Regulation (QMSR, 21 CFR Part 820, effective 2 February 2026)
-**Package status:** Revision A, DRAFT. Not effective until the Quality Manager and CEO approve it (see SOP-001 §5).
+- **Organization:** PreCuraAI, LLC — 1350 Broadway, 11th Floor, New York, NY 10018
+- **Product:** CorvixIQ clinical genomics platform (Decode, Focus, Spectrum, Expert, Reports)
+- **Standard:** ISO 13485:2016, as incorporated by reference into FDA's Quality Management System Regulation (QMSR, 21 CFR Part 820, effective 2 February 2026)
+- **Package status:** Revision A, DRAFT. Not effective until the Quality Manager and CEO approve it (see SOP-001 §5).
 
 ---
 
